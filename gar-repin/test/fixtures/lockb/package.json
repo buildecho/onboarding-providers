@@ -1,0 +1,8 @@
+{
+  "name": "lockb-fixture",
+  "version": "1.0.0",
+  "dependencies": {
+    "minimatch": "9.0.9",
+    "tar": "7.5.22"
+  }
+}

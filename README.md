@@ -21,6 +21,8 @@ The Terraform and Pulumi modules can optionally manage the repository creation t
 | **Terraform** | ✅ Ready | [`/echo-terraform-gar-mirror`](./echo-terraform-gar-mirror) |
 | **Pulumi** | ✅ Ready | [`/echo-pulumi-gar-mirror`](./echo-pulumi-gar-mirror) |
 
+npm through GAR: [`/gar-repin`](./gar-repin) points a project's lockfile at Echo's patched builds when its GAR npm repository uses `npm-gar.echohq.com` as the upstream.
+
 ### Azure Container Registry (ACR) Artifact Cache
 
 | Tool | Status | Directory |
